@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <!-- HTML5 doctype -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfólio • Leonardo Namora</title>
+  <meta name="description" content="Projetos e trabalhos desenvolvidos.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container navbar">
+    <a class="brand" href="index.html" aria-label="Página inicial">
+      <span class="dot" aria-hidden="true"></span>
+      <span>Leonardo&nbsp;Namora</span>
+    </a>
+
+    <!-- Botão mobile para abrir/fechar o menu -->
+    <button class="nav-toggle" aria-label="Abrir menu" aria-controls="primary-menu" aria-expanded="false">Menu</button>
+
+    <!-- Menu visível em todas as páginas -->
+    <nav aria-label="Navegação principal">
+      <ul id="primary-menu">
+        <li><a href="index.html">Sobre mim</a></li>
+        <li><a href="formacao.html">Formação</a></li>
+        <li><a href="portfolio.html">Portfólio</a></li>
+        <li><a href="contato.html">Contato</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main class="container">
+
+  <section class="hero">
+    <span class="badge">🧰 Projetos</span>
+    <h1>Portfólio</h1>
+    <p class="lead">
+      Aqui estão alguns exemplos de projetos e atividades do curso.
+    </p>
+  </section>
+
+  <section class="portfolio-grid">
+    <!-- Cada projeto é um link para um arquivo -->
+    <a class="project" href="https://drive.google.com/file/d/1ASWcvz57rQS3w8HsapipnCTGGnjH6iSh/view?usp=sharing" target="_blank" rel="noopener">
+      <h3>Trabalho Python</h3>
+      <p>Relatório do Trabalho em Python.</p>
+      <span class="note">Abrirá em nova aba</span>
+    </a>
+
+    <a class="project" href="https://drive.google.com/file/d/1rSVRKnQE5hdQY0L9yXV9k3b2eAJq0vYw/view?usp=sharing" target="_blank" rel="noopener">
+      <h3>Trabalho Banco de Dados</h3>
+      <p>Trabalho de Banco de dados SQL com consultas.</p>
+      <span class="note">Abrirá em nova aba</span>
+    </a>
+  </section>
+
+</main>
+<footer>
+  <!-- Rodapé simples com direitos autorais -->
+  © <span id="ano"></span> Leonardo Namora — Site acadêmico
+</footer>
+<script src="main.js"></script>
+</body>
+</html>

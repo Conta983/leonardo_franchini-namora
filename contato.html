@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <!-- HTML5 doctype -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contato • Leonardo Namora</title>
+  <meta name="description" content="Formulário de contato (visual)">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container navbar">
+    <a class="brand" href="index.html" aria-label="Página inicial">
+      <span class="dot" aria-hidden="true"></span>
+      <span>Leonardo&nbsp;Namora</span>
+    </a>
+
+    <!-- Botão mobile para abrir/fechar o menu -->
+    <button class="nav-toggle" aria-label="Abrir menu" aria-controls="primary-menu" aria-expanded="false">Menu</button>
+
+    <!-- Menu visível em todas as páginas -->
+    <nav aria-label="Navegação principal">
+      <ul id="primary-menu">
+        <li><a href="index.html">Sobre mim</a></li>
+        <li><a href="formacao.html">Formação</a></li>
+        <li><a href="portfolio.html">Portfólio</a></li>
+        <li><a href="contato.html">Contato</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main class="container">
+  <!--FORMULÁRIO VISUAL APENAS-->
+  <section class="hero">
+    <span class="badge">✉️ Fale comigo</span>
+    <h1>Contato</h1>
+    <p class="lead">Formulário visual (HTML e CSS).</p>
+  </section>
+
+  <!-- FORMULÁRIO VISUAL: nome, email e mensagem -->
+  <form class="form" id="contact-form">
+    <div class="input">
+      <label for="name">Nome</label>
+      <input type="text" id="name" name="name" placeholder="Seu nome" required>
+    </div>
+
+    <div class="input">
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" placeholder="Email" required>
+    </div>
+
+    <div class="input">
+      <label for="message">Mensagem</label>
+      <textarea id="message" name="message" rows="6" placeholder="Escreva sua mensagem..." required></textarea>
+    </div>
+
+    <button class="button" type="submit">Enviar mensagem</button>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <!-- *Demonstração: o envio é simulado via JavaScript. -->
+  </form>
+
+</main>
+<footer>
+  <!-- Rodapé simples com direitos autorais -->
+  © <span id="ano"></span> Leonardo Namora — Site acadêmico
+</footer>
+<script src="main.js"></script>
+</body>
+</html>
